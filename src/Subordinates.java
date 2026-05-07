@@ -18,7 +18,7 @@ public class Subordinates {
             childCount[parent[i]]++; // contar hijos
         }
 
-        // Cola para nodos listos (hojas)
+        // Cola para nodos listos(hojas)
         Deque<Integer> queue = new ArrayDeque<>();
 
         // Inicializar con hojas
